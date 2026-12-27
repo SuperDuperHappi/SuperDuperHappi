@@ -5,20 +5,20 @@
 
 
 
-hi im doux or 770 no like just call me whatever you want idc
+call me Doux / Daniel or ZeroChan
 
 
-im a human , age is minor , woman
+im a minor
+
+im a bigender people and i go by He / She 
+
+i like gay people and my stupid friend
 
 
 i draw and play pony town
 
 
-no stop involve me w Yui / n89wm anymore; i don't like them
-
-
-i'm an MCYT cosplayer and usually appear in the corner of the map (cuz i'm shy
-
+I like cosplay and usually online near the cave or something
 
 
 everyone pls interact but my ex frnds ik your still stalking my account 
